@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trek Gallery | BOOTpaths Agasthyarkoodam 2026</title>
+    <meta name="description"
+        content="Explore the breathtaking photo gallery of Agasthyarkoodam trek. See misty shola forests, grasslands ascent, Western Ghats wildlife, and summit views.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header scrolled">
+        <div class="header-container">
+            <a href="index.html" class="logo-area">
+                <img src="Assets/logo.png" alt="BOOTpaths Logo" class="logo-img" onerror="this.style.display='none';">
+                <div class="logo-branding">
+                    <span class="logo-text">BOOT<span>paths</span></span>
+                    <span class="logo-slogan">Every Step, A New Story</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#hero" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About Peak</a>
+                <a href="index.html#trail" class="nav-link">Trail Map</a>
+                <a href="index.html#pricing" class="nav-link">Packages</a>
+                <a href="index.html#batches" class="nav-link">Batches</a>
+                <a href="index.html#rules" class="nav-link">Guidelines</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="index.html#batches" class="btn btn-primary btn-sm btn-glow">Pre-Book Now</a>
+                <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <button class="mobile-nav-close" id="mobileNavClose"><i class="fa-solid fa-xmark"></i></button>
+        <nav class="mobile-nav-links">
+            <a href="index.html#hero" class="mobile-link">Home</a>
+            <a href="index.html#about" class="mobile-link">About Peak</a>
+            <a href="index.html#trail" class="mobile-link">Trail Map</a>
+            <a href="index.html#pricing" class="mobile-link">Packages</a>
+            <a href="index.html#batches" class="mobile-link">Batches</a>
+            <a href="index.html#rules" class="mobile-link">Guidelines</a>
+            <a href="gallery.html" class="mobile-link text-accent">Gallery</a>
+            <a href="index.html#contact" class="mobile-link">Contact</a>
+            <a href="index.html#batches" class="btn btn-primary btn-glow mt-4">Pre-Book Now</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Gallery Header Section -->
+        <section class="gallery-section"
+            style="padding-top: calc(var(--header-height) + 3rem); padding-bottom: 5rem; min-height: 85vh;">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-pretitle">Visual Journey</span>
+                    <h2 class="section-title">Explore Agasthyarkoodam</h2>
+                    <p class="section-subtitle max-w-600">
+                        Witness the breathtaking wilderness, misty trails, rare wildlife, and sacred peak of
+                        Agasthyarkoodam.
+                    </p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All Photos</button>
+                    <button class="filter-btn" data-filter="trail">Trail Paths</button>
+                    <button class="filter-btn" data-filter="flora-fauna">Flora & Fauna</button>
+                    <button class="filter-btn" data-filter="summit">Summit Views</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+                    <!-- Item 1 -->
+                    <div class="gallery-item glass-panel" data-category="flora-fauna">
+                        <img src="Assets/Galary1.png" alt="Moss-Covered Ancient tree" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Moss-Covered Ancient tree</h4>
+                            <p>Towering for centuries, these ancient rainforest giants are draped in lush moss, lichens, and epiphytes—silent witnesses to the untouched wilderness of Agastyarkoodam.</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="gallery-item glass-panel" data-category="trail">
+                        <img src="Assets/Galary2.png" alt="The Trail Less Travelled" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>The Trail Less Travelled</h4>
+                            <p>Follow the secluded forest trail through one of India's most protected wilderness landscapes. Every step unveils new sights, sounds, and the timeless beauty of the Western Ghats.</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="gallery-item glass-panel" data-category="summit">
+                        <img src="Assets/Galary3.png" alt="Standing Above the Clouds" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Standing Above the Clouds</h4>
+                            <p>A breathtaking moment where the mountains rise above a sea of clouds. Standing here, you'll feel as though you've stepped into a world where the sky begins beneath your feet.</p>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="gallery-item glass-panel" data-category="summit">
+                        <img src="Assets/Galary4.png" alt="Agastyarkoodam Peak at Dawn" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Agastyarkoodam Peak at Dawn</h4>
+                            <p>As the first rays of sunlight embrace the sacred peak, Agastyarkoodam awakens in golden hues. A serene and unforgettable spectacle that perfectly blends nature's beauty with the mountain's spiritual essence.</p>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="gallery-item glass-panel" data-category="flora-fauna">
+                        <img src="Assets/Galary5.png" alt="Sun-Kissed Rainforest Giant" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Sun-Kissed Rainforest Giant</h4>
+                            <p>Morning sunlight filters through the dense rainforest canopy, creating enchanting beams that illuminate one of the oldest evergreen forests in the Western Ghats. Every step feels like walking through nature's cathedral.</p>
+                        </div>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="gallery-item glass-panel" data-category="trail">
+                        <img src="Assets/Galary6.png" alt="The Wild Crossing" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>The Wild Crossing</h4>
+                            <p>Cross crystal-clear mountain streams using safety ropes as you navigate one of the most thrilling sections of the Agastyarkoodam trek. A true test of balance, teamwork, and adventure.</p>
+                        </div>
+                    </div>
+                    <!-- Item 7 -->
+                    <div class="gallery-item glass-panel" data-category="trail">
+                        <img src="Assets/Galary7.png" alt="Waterfall Stream Crossing" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Waterfall Stream Crossing</h4>
+                            <p>Experience the thrill of trekking through flowing waterfalls and cascading streams, where every crossing adds to the excitement of this unforgettable wilderness journey.</p>
+                        </div>
+                    </div>
+                    <!-- Item 8 -->
+                    <div class="gallery-item glass-panel" data-category="trail">
+                        <img src="Assets/Galary8.png" alt="Helping Hands, Strong Hearts" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Helping Hands, Strong Hearts</h4>
+                            <p>In the wilderness, every challenge is overcome together. Whether crossing streams or navigating rugged terrain, teamwork, trust, and a helping hand transform every obstacle into a shared achievement.</p>
+                        </div>
+                    </div>
+                    <!-- Item 9 -->
+                    <div class="gallery-item glass-panel" data-category="trail">
+                        <img src="Assets/Galary9.png" alt="Deep Into the Wilderness" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Deep Into the Wilderness</h4>
+                            <p>Leave the world behind as the trail winds through dense evergreen forests, towering trees, and pristine landscapes at the heart of the Agasthyamalai wilderness.</p>
+                        </div>
+                    </div>
+                    <!-- Item 10 -->
+                    <div class="gallery-item glass-panel" data-category="flora-fauna">
+                        <img src="Assets/Galary10.png" alt="Nature's Green Carpet" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Nature's Green Carpet</h4>
+                            <p>The vibrant green carpet covering rocks and tree trunks is a thriving layer of moss and algae, nourished by the region's clean air, abundant rainfall, and pristine environment. It is a natural indicator of a healthy, undisturbed rainforest ecosystem.</p>
+                        </div>
+                    </div>
+                    <!-- Item 11 -->
+                    <div class="gallery-item glass-panel" data-category="summit">
+                        <img src="Assets/Galary11.png" alt="Aithuthalai Pothigai Standing Above the Clouds" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Aithuthalai Pothigai Standing Above the Clouds</h4>
+                            <p>The iconic five-peaked Aithuthalai Pothigai emerges majestically above a blanket of clouds, offering one of the most spectacular vistas in the Agasthyamalai range. A sight that rewards every step of the journey.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button id="lightboxClose" class="lightbox-close" aria-label="Close View"><i
+                class="fa-solid fa-xmark"></i></button>
+        <button id="lightboxPrev" class="lightbox-prev" aria-label="Previous Image"><i
+                class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <div class="lightbox-img-wrapper">
+                <img id="lightboxImg" src="" alt="" class="lightbox-img">
+            </div>
+            <div class="lightbox-caption">
+                <h4 id="lightboxTitle"></h4>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+        <button id="lightboxNext" class="lightbox-next" aria-label="Next Image"><i
+                class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>BOOT<span>paths</span></h3>
+                    <p class="slogan">Every Step, A New Story 👣</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html#hero">Home</a>
+                    <a href="index.html#about">About Peak</a>
+                    <a href="index.html#trail">Trail Map</a>
+                    <a href="index.html#pricing">Packages</a>
+                    <a href="index.html#batches">Batches</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BOOTpaths Trekking Firm. All rights reserved. In partnership with Decathlon Kottayam.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
