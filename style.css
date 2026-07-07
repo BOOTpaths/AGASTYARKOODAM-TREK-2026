@@ -522,6 +522,8 @@ section {
     line-height: 1.05;
     letter-spacing: 0.05em;
     display: block;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .hero-title-sub {
@@ -1886,8 +1888,42 @@ section {
 }
 
 @media (max-width: 480px) {
+    .section-title {
+        font-size: 1.75rem;
+    }
+    .hero-title-main {
+        font-size: clamp(1.6rem, 9.5vw, 2.3rem);
+        letter-spacing: 0.02em;
+    }
+    .hero-title-sub {
+        font-size: clamp(1.1rem, 6vw, 1.3rem);
+    }
+    .hero-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 2rem;
+    }
+    .hero-ctas {
+        margin-bottom: 2.5rem;
+    }
+    .btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+    }
+    .btn-lg {
+        padding: 0.95rem 2rem;
+        font-size: 1rem;
+    }
     .trek-highlights {
         grid-template-columns: 1fr;
+    }
+    .image-stack {
+        height: 300px;
+    }
+    .main-img-wrapper {
+        height: 280px;
+    }
+    .pane-header-info h3 {
+        font-size: clamp(1.2rem, 5vw, 1.45rem);
     }
     .gallery-grid {
         grid-template-columns: 1fr;
